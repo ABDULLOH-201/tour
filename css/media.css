@@ -1,0 +1,12 @@
+@media (max-width: 1430px) {
+    .navbar{
+        padding: 50px !important;   
+    }
+}
+@media (max-width: 780px) {
+    .navbar{
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 30px;
+    }
+}
